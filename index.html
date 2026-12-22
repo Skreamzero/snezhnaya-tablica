@@ -19,27 +19,31 @@ button{cursor:pointer;min-height:44px}
 <style>
 header{position:relative;background:var(--sky);color:#fff;overflow:hidden;height:clamp(250px,34vw,340px)}
 header>svg{position:absolute;inset:0;width:100%;height:100%}
+@media(min-width:1200px){header>svg.art{width:1200px;left:calc(50% - 600px)}}
+@media(max-width:600px){header{height:300px}.art>circle{display:none}#bulbs{bottom:10px}}
 header .wrap{position:relative;padding-top:clamp(14px,2.4vw,26px)}
 h1{font-size:clamp(32px,5.4vw,52px);font-weight:900}
-header p{margin:6px 0 0;max-width:24em;font-weight:700}
+header p{margin:6px 0 0;max-width:29em;font-weight:700}
 #bulbs{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:clamp(2px,1vw,12px);padding-inline:8px}
 #bulbs button{width:clamp(38px,8vw,60px);height:54px;border:3px solid #fff;border-radius:50% 50% 46% 46%/40% 40% 60% 60%;background:var(--deep);color:#fff;font:900 20px Rubik,sans-serif;padding:0}
 #bulbs button.ok{background:#ffd447;color:var(--ink)}
 #bulbs button.now{background:var(--hot);color:var(--ink);transform:translateY(-7px)}
 </style>
 <header>
-<svg viewBox="0 0 1200 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<circle cx="820" cy="92" r="54" fill="#ffd9c9"/><circle cx="842" cy="80" r="50" fill="#b5122e"/>
-<g fill="#fff"><circle cx="560" cy="50" r="3"/><circle cx="640" cy="120" r="4"/><circle cx="720" cy="40" r="3"/><circle cx="930" cy="60" r="4"/><circle cx="1010" cy="130" r="3"/><circle cx="480" cy="140" r="3"/><circle cx="1100" cy="40" r="4"/><circle cx="320" cy="170" r="3"/><circle cx="130" cy="165" r="4"/></g>
+<svg viewBox="0 0 1200 340" preserveAspectRatio="none" aria-hidden="true">
 <path d="M0 235Q190 150 400 222T800 200T1200 215V340H0Z" fill="#cf4a5c"/>
 <path d="M0 270Q260 195 520 252T1200 232V340H0Z" fill="#f3b3b8"/>
+<path d="M0 300Q300 236 640 282T1200 268V340H0Z" fill="#fff"/>
+<path d="M0 262Q300 306 600 286T1200 262" fill="none" stroke="#2d0911" stroke-width="3"/>
+</svg>
+<svg class="art" viewBox="0 0 1200 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<circle cx="820" cy="92" r="54" fill="#ffd9c9"/><circle cx="842" cy="80" r="50" fill="#b5122e"/>
+<g fill="#fff"><circle cx="720" cy="40" r="3"/><circle cx="930" cy="60" r="4"/><circle cx="1010" cy="130" r="3"/><circle cx="1100" cy="40" r="4"/></g>
 <g id="tree"><path d="M690 262V244H706V262Z" fill="#5a2415"/><path d="M698 130L740 196H722L754 246H642L674 196H656Z" fill="#0f5a45"/><path d="M698 130L740 196H722L754 246H698Z" fill="#0a4334"/><circle cx="686" cy="186" r="6" fill="#ffd447"/><circle cx="712" cy="212" r="6" fill="#ff8a1f"/><circle cx="672" cy="230" r="6" fill="#ff8fa3"/></g>
 <g><path d="M480 250V196H596V250Z" fill="#7d0a20"/><path d="M560 250V196H596V250Z" fill="#5f0617"/><path d="M462 200L538 146L614 200Q600 208 590 198Q574 212 560 198Q542 212 528 198Q510 212 496 198Q478 212 462 200Z" fill="#fff"/><path d="M500 210H528V234H500Z" fill="#ffd447"/><path d="M514 210V234M500 222H528" stroke="#7d0a20" stroke-width="3"/></g>
 <g><ellipse cx="910" cy="268" rx="70" ry="10" fill="#e08b95"/><circle cx="905" cy="226" r="46" fill="#fff"/><path d="M905 180A46 46 0 0 1 905 272A62 62 0 0 0 905 180Z" fill="#fbd0d3"/><circle cx="905" cy="158" r="32" fill="#fff"/><path d="M905 126A32 32 0 0 1 905 190A44 44 0 0 0 905 126Z" fill="#fbd0d3"/><circle cx="894" cy="152" r="4" fill="#2d0911"/><circle cx="914" cy="152" r="4" fill="#2d0911"/><path d="M903 160L872 168L903 169Z" fill="#ff8a1f"/><path d="M892 174Q904 182 916 173" fill="none" stroke="#2d0911" stroke-width="3" stroke-linecap="round"/><path d="M880 130Q905 116 931 130L926 92Q905 84 885 92Z" fill="#0f5a45"/><circle cx="905" cy="86" r="9" fill="#fff"/><path d="M876 184Q905 200 934 184L936 196Q905 212 875 196Z" fill="#ff8a1f"/><path d="M925 196L944 236L930 240L914 200Z" fill="#e36f0b"/>
 <path d="M948 214L992 184M858 214L826 196" stroke="#5a2415" stroke-width="6" stroke-linecap="round"/>
 <g transform="translate(972 128) rotate(8)"><path d="M0 0H72V56H0Z" fill="#fff" stroke="#2d0911" stroke-width="3"/><path d="M0 14H72M0 28H72M0 42H72M24 0V56M48 0V56" stroke="#2d0911" stroke-width="2"/><path d="M25 15H47V27H25Z" fill="#ff8a1f"/></g></g>
-<path d="M0 300Q300 236 640 282T1200 268V340H0Z" fill="#fff"/>
-<path d="M0 262Q300 306 600 286T1200 262" fill="none" stroke="#2d0911" stroke-width="3"/>
 </svg>
 <div class="wrap"><h1>Снежная таблица</h1><p>Помоги посчитать бюджет новогодней вечеринки: пройди семь уровней и освой таблицы.</p></div>
 <nav id="bulbs" aria-label="Уровни"></nav>
@@ -108,6 +112,22 @@ header p{margin:6px 0 0;max-width:24em;font-weight:700}
 #letter dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px 34px;margin:22px 0}
 #letter dt{font:700 19px ui-monospace,Consolas,monospace;color:var(--sky)}#letter dd{margin:2px 0 0}
 #sign{font:900 20px Rubik,sans-serif;text-align:right}
+</style>
+<style>
+/* Размеры экранов: 1920x1080, 2560 и шире, ноутбуки, телефоны */
+html{background:var(--shade)}
+@media(min-width:1100px){
+#game.p{grid-template-columns:minmax(0,4fr) minmax(0,9fr)}
+#game.p #app{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:10px}
+#game.p #sheet th:nth-child(2){width:33%}
+#game.p #bar{grid-column:1/-1;margin:0}
+#game.p #pie{margin:0;display:grid!important;align-items:center}
+#pie text{font-size:16px}}
+@media(min-width:821px) and (max-height:780px){header{height:225px}header>svg.art{width:794px;left:calc(50% - 280px)}#game{padding-top:14px}#sheet td{height:38px}h1{font-size:44px}}
+@media(min-width:1700px) and (min-height:860px){.wrap{max-width:1400px}header{height:300px}header>svg.art{left:calc(50% - 480px)}body{zoom:1.15}}
+@media(min-width:1700px) and (min-height:1000px){body{zoom:1.25}}
+@media(min-width:2300px) and (min-height:1150px){body{zoom:1.5}}
+@media(min-width:3400px) and (min-height:1700px){body{zoom:2.2}}
 </style>
 <section id="end" hidden><div class="wrap"><div id="cert"><h2>Мастер таблиц</h2><p>Эта грамота вручается</p><input id="kid" maxlength="40" placeholder="Впиши своё имя" aria-label="Имя для грамоты"><p>за точный бюджет, верные формулы и найденные ошибки</p><p id="stars"></p></div></div></section>
 <section id="memo"><div class="wrap"><button id="env" aria-expanded="false" aria-controls="letter"><svg viewBox="0 0 400 250" aria-hidden="true">
@@ -185,7 +205,7 @@ const msg=(t,k='')=>{$('msg').innerHTML=t;$('msg').className=k};
 function bulbs(){$('bulbs').innerHTML=LV.map((l,i)=>`<button data-l="${i}" class="${S.stars[i]?'ok':''} ${i===S.lv?'now':''}" aria-label="Уровень ${i+1}: ${l.name}" title="${l.name}">${l.sand?'★':i+1}</button>`).join('');
  $('end').hidden=!S.won;const n=Object.values(S.stars).reduce((a,b)=>a+b,0);$('stars').textContent=`Звёзд собрано: ${n} из ${(LV.length-1)*3}`}
 function build(){const l=lv();$('sheet').innerHTML='<tr><th></th>'+[...Array(l.cols)].map((_,c)=>`<th data-c="${L[c]}">${L[c]}</th>`).join('')+'</tr>'+[...Array(l.rows)].map((_,r)=>`<tr><th data-r="${r+1}">${r+1}</th>`+[...Array(l.cols)].map((_,c)=>`<td data-a="${L[c]}${r+1}"></td>`).join('')+'</tr>').join('');
- $('bar').style.display=l.shoot?'none':'';$('undo').hidden=!!l.shoot;$('pie').style.display=l.pie?'block':'none'}
+ $('game').classList.toggle('p',!!l.pie);$('bar').style.display=l.shoot?'none':'';$('undo').hidden=!!l.shoot;$('pie').style.display=l.pie?'block':'none'}
 function draw(){const l=lv(),s=st(),txt=$('fx').value;
  for(const td of $('sheet').querySelectorAll('td')){const a=td.dataset.a,v=get(a),me=a===sel&&!l.shoot;td.className='';
   if(l.shoot){const hit=done||shots.slice(0,S.step).includes(a);td.style.background=hit&&treeAll.includes(a)?(a==='D1'?'#ffd447':a==='D6'?'#8a4a2b':'#0f5a45'):'';td.setAttribute('aria-label',a);continue}
@@ -200,9 +220,9 @@ function draw(){const l=lv(),s=st(),txt=$('fx').value;
  $('steps').innerHTML=l.steps.map((_,i)=>`<i class="${done||i<S.step?'on':''}"></i>`).join('');
  $('name').textContent=l.name;$('learn').textContent=l.learn;$('say').innerHTML=done?l.win:s.say;$('next').hidden=!done;$('help').hidden=done;pie()}
 function pie(){const l=lv();if(!l.pie)return;const d=[];for(let r=2;r<=(l.sand?l.rows:6);r++){const v=get(l.pie+r),n=S.cells['A'+r];if(typeof v==='number'&&v>0&&n&&!/^(итог|всего)/i.test(n)&&!(l.sand&&isF(l.pie+r)))d.push([n,v,r])}
- const T=d.reduce((a,b)=>a+b[1],0);$('pie').innerHTML='<svg viewBox="0 0 460 250" role="img" aria-label="Круговая диаграмма"></svg>';const g=$('pie').firstChild;if(!T)return;let a=-Math.PI/2;
- g.innerHTML=d.map(([n,v,r],i)=>{const w=v/T*Math.PI*2,b=a+Math.min(w,6.2831),m=a+w/2,p=(t,R)=>`${230+R*Math.cos(t)} ${125+R*Math.sin(t)}`,x=230+104*Math.cos(m),y=125+108*Math.sin(m);const o=`<path data-n="${r}" fill="${COL[(r-2)%5]}" d="M230 125L${p(a,92)}A92 92 0 ${w>Math.PI?1:0} 1 ${p(b,92)}Z"/><text x="${x}" y="${y+4}" text-anchor="${Math.cos(m)<0?'end':'start'}"></text>`;a+=w;return o}).join('');
- g.querySelectorAll('text').forEach((t,i)=>t.textContent=`${d[i][0].slice(0,12)} ${Math.round(d[i][1]/T*100)}%`)}
+ const T=d.reduce((a,b)=>a+b[1],0);$('pie').innerHTML='<svg viewBox="0 0 460 340" role="img" aria-label="Круговая диаграмма"></svg>';const g=$('pie').firstChild;if(!T)return;let a=-Math.PI/2;
+ g.innerHTML=d.map(([n,v,r],i)=>{const w=v/T*Math.PI*2,b=a+Math.min(w,6.2831),m=a+w/2,p=(t,R)=>`${230+R*Math.cos(t)} ${170+R*Math.sin(t)}`,x=230+134*Math.cos(m),y=166+143*Math.sin(m);const o=`<path data-n="${r}" fill="${COL[(r-2)%5]}" d="M230 170L${p(a,122)}A122 122 0 ${w>Math.PI?1:0} 1 ${p(b,122)}Z"/><text x="${x}" y="${y+4}" text-anchor="${Math.cos(m)<0?'end':'start'}"></text>`;a+=w;return o}).join('');
+ g.querySelectorAll('text').forEach((t,i)=>{const X=t.getAttribute('x');t.innerHTML=`<tspan x="${X}" dy="-6"></tspan><tspan x="${X}" dy="18"></tspan>`;t.children[0].textContent=d[i][0].slice(0,11);t.children[1].textContent=Math.round(d[i][1]/T*100)+'%'})}
 function start(i,keep){S.lv=i;if(!keep){S.step=0;S.hints=0;S.cells=LV[i].sand&&S.sand?S.sand:LV[i].cells()}done=false;edit=false;hist=[];sel=lv().steps[S.step].go?.[0]||(lv().pie||lv().free?'D2':'A1');if(lv().open&&!st().go)sel=lv().free?'A1':'C3';$('fx').value='';$('hint').hidden=true;msg(lv().shoot?'Нажимай на клетки поля.':'');build();bulbs();draw();save();extra()}
 function extra(){let b=$('fill');if(!b){b=document.createElement('button');b.id='fill';b.className='b';b.textContent='Протянуть вниз';$('undo').before(b);b.onclick=()=>{if(edit)commit();if(isF(sel)&&!locked(sel))fill(sel,lv().sand?Math.min(lv().rows,+sel.slice(1)+1):6);else msg('Сначала выбери ячейку с формулой.','bad')}}b.hidden=!(S.lv===2||lv().sand)}
 function party(n){for(let i=0;i<n;i++){const f=document.createElement('i');f.className='flake';f.style.cssText=`left:${Math.random()*100}vw;background:${COL[i%5]};animation-delay:${Math.random()*.8}s;border-radius:${i%2?50:0}%`;f.onanimationend=()=>f.remove();document.body.append(f);setTimeout(()=>f.remove(),4000)}}
